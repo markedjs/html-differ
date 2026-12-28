@@ -1,3 +1,9 @@
+## [5.0.6](https://github.com/markedjs/html-differ/compare/v5.0.5...v5.0.6) (2026-12-28)
+
+### Bug Fixes
+
+* **deps:** update all deps ([#617](https://github.com/markedjs/html-differ/issues/617)) ([d67a868](https://github.com/markedjs/html-differ/commit/d67a868e2b86a8c72092cc4b0a45c03d30d557fc))
+
 ## [5.0.5](https://github.com/markedjs/html-differ/compare/v5.0.4...v5.0.5) (2026-04-15)
 
 
