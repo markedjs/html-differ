@@ -30,7 +30,7 @@
   "dependencies": {
     "chalk": "^6.0.0",
     "coa": "^2.0.2",
-    "diff": "^9.0.0",
+    "diff": "^10.0.1",
     "parse5-sax-parser": "^8.0.0"
   },
   "devDependencies": {
